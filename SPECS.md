@@ -5,6 +5,7 @@ Native menu bar client for the ETECSA Nauta captive portal (`https://secure.etec
 ## 1. Requirements
 
 - macOS 12.0+ (Monterey). Launch-at-login uses `SMAppService` and is only offered on macOS 13+.
+- Release app bundles include both Intel (`x86_64`) and Apple Silicon (`arm64`) binaries.
 - Build: Swift 5.7+ toolchain (Xcode 14+ or Command Line Tools).
 - Runtime dependencies: none. AppKit + Foundation + Security only.
 
@@ -118,7 +119,7 @@ UI is bilingual Spanish/English via the in-code `L10n` table (`NautaConnectCore/
 ```sh
 swift build                 # debug build
 swift test                  # parser unit tests
-./scripts/build-app.sh      # release build → dist/NautaConnectPlus.app (ad-hoc signed)
+./scripts/build-app.sh      # universal release build → dist/NautaConnectPlus.app (ad-hoc signed)
 ```
 
 Icons are pre-generated and committed. To regenerate from the SVG sources (requires `librsvg`: `brew install librsvg`):
