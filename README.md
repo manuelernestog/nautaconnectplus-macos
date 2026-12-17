@@ -8,7 +8,7 @@
 
 > **Fork notice:** NautaConnectPlus is a fork of the original [NautaConnect for macOS](https://github.com/albertolicea00/nautaconnect-macos) by [@albertolicea00](https://github.com/albertolicea00).
 
-![Platform](https://img.shields.io/badge/platform-macOS%2012%2B-000066)
+![Platform](https://img.shields.io/badge/platform-macOS%2012%2B%20Intel%20%7C%20Apple%20Silicon-000066)
 ![Swift](https://img.shields.io/badge/Swift-5.7-F05138?logo=swift&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![UI](https://img.shields.io/badge/UI-Espa%C3%B1ol%20%7C%20English-00CCFF)
@@ -22,6 +22,7 @@ If you use the internet in Cuba, you know the ritual: open the ETECSA captive po
 
 **NautaConnectPlus fixes that.** It lives quietly in your menu bar and gives you the whole Nauta session lifecycle in one click:
 
+- 💻 **Intel and Apple Silicon** — the release app includes native binaries for both architectures, including Intel Macs running macOS Tahoe.
 - 🔌 **One-click connect & disconnect** — no browser, no tabs, no portal roulette.
 - ⏱ **Live session timer in the menu bar** — always know how long you've been online.
 - ⌛ **Remaining time at a glance** — queries your account's leftover hours directly from the portal.
